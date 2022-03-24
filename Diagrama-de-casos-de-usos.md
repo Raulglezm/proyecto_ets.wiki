@@ -52,7 +52,7 @@
 
 |  Caso de Uso	CU | Ver Historial |
 |---|---|
-| Fuentes  | El caso de uso se sustenta en [este documento](https://github.com/Raulglezm/proyecto_ets/blob/imagen/proyectoCaso.png).  |
+| Fuentes  | El caso de uso se sustenta en [este documento](https://github.com/Raulglezm/proyecto_ets/blob/imagen/proyectoCasoDeUso.png).  |
 | Actor  |  Administrador/Usuario |
 | Descripción | El administrador/Usuario mira el historial. |
 | Flujo básico | El administrador/Usuario revisa el historial . |
@@ -67,7 +67,7 @@
 
 |  Caso de Uso	CU | Elegir Producto |
 |---|---|
-| Fuentes  | El caso de uso se sustenta en [este documento](https://github.com/Raulglezm/proyecto_ets/blob/imagen/proyectoCaso.png).  |
+| Fuentes  | El caso de uso se sustenta en [este documento](https://github.com/Raulglezm/proyecto_ets/blob/imagen/proyectoCasoDeUso.png).  |
 | Actor  |  Administrador |
 | Descripción | El administrador añade el producto. |
 | Flujo básico | El administrador realizara buscará préviamente un producto para añadirlo . |
@@ -82,7 +82,7 @@
 
 |  Caso de Uso	CU | Eliminar Producto |
 |---|---|
-| Fuentes  | El caso de uso se sustenta en [este documento](https://github.com/Raulglezm/proyecto_ets/blob/imagen/proyectoCaso.png).  |
+| Fuentes  | El caso de uso se sustenta en [este documento](https://github.com/Raulglezm/proyecto_ets/blob/imagen/proyectoCasoDeUso.png).  |
 | Actor  |  Administrador |
 | Descripción | El administrador elimina el producto. |
 | Flujo básico | El administrador eliminará el producto. |
@@ -97,7 +97,7 @@
 
 |  Caso de Uso	CU | Consultar Producto |
 |---|---|
-| Fuentes  | El caso de uso se sustenta en [este documento](https://github.com/Raulglezm/proyecto_ets/blob/imagen/proyectoCaso.png).  |
+| Fuentes  | El caso de uso se sustenta en [este documento](https://github.com/Raulglezm/proyecto_ets/blob/imagen/proyectoCasoDeUso.png).  |
 | Actor  |  Administrador/Usuario |
 | Descripción | El administrador/Usuario consultará el producto. |
 | Flujo básico | El administrador/Usuario consultará las características del producto. |
@@ -113,7 +113,7 @@
 
 |  Caso de Uso	CU | Filtrar |
 |---|---|
-| Fuentes  | El caso de uso se sustenta en [este documento](https://github.com/Raulglezm/proyecto_ets/blob/imagen/proyectoCaso.png).  |
+| Fuentes  | El caso de uso se sustenta en [este documento](https://github.com/Raulglezm/proyecto_ets/blob/imagen/proyectoCasoDeUso.png).  |
 | Actor  |  Usuario |
 | Descripción | El Usuario filtrará el producto. |
 | Flujo básico | El Usuario filtrará el producto que desee buscar. |
@@ -128,7 +128,7 @@
 
 |  Caso de Uso	CU | Iniciar Sesión |
 |---|---|
-| Fuentes  | El caso de uso se sustenta en [este documento](https://github.com/Raulglezm/proyecto_ets/blob/imagen/proyectoCaso.png).  |
+| Fuentes  | El caso de uso se sustenta en [este documento](https://github.com/Raulglezm/proyecto_ets/blob/imagen/proyectoCasoDeUso.png).  |
 | Actor  |  Usuario |
 | Descripción | El Usuario iniciará sesión. |
 | Flujo básico | El Usuario iniciará sesión. |
