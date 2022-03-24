@@ -7,8 +7,9 @@
 
   El presente documento especifica el __diagrama de casos de uso__ de la aplicación __ShopGaming__ donde compran los mejores jugadores.
 <div align="center">
-<img src="https://user-images.githubusercontent.com/91631138/159379208-94781f45-e083-4fd9-9c05-a23603b38145.png" />
+<img src="https://user-images.githubusercontent.com/91153605/159990104-f0ed9071-81ce-45cc-82a3-2c91b05c325c.png" />
 </div>
+
 
 ### Descripción
    La aplicación se puede interactuar con dos actores, donde el usuario es el comprador que puede ver el historial, filtrar, buscar, consultar e iniciar sesión; el vendedor, puede ver historial, añadir producto o eliminarlo.
