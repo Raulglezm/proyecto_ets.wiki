@@ -1,20 +1,20 @@
-## Índice
-  - [Introducción](#introducción).
-  - [Descripción](#descripción).
-  - [Especificación de actores](#especificación-de-actores).
+## Index
+  - [Introduction](#Introduction).
+  - [Description](#description).
+  - [Actors Specification](#Actors-Specification).
 
-### Introducción
+### Introduction
 
-  El presente documento especifica el __diagrama de casos de uso__ de la aplicación __ShopGaming__ donde compran los mejores jugadores.
+ This document specifies the __use case diagram__ of the __ShopGaming__ application where the best players buy.
 <div align="center">
 <img src="https://user-images.githubusercontent.com/91153605/159990104-f0ed9071-81ce-45cc-82a3-2c91b05c325c.png" />
 </div>
 
 
-### Descripción
+### Description
    La aplicación se puede interactuar con dos actores, donde el usuario es el comprador que puede ver el historial, filtrar, buscar, consultar e iniciar sesión; el vendedor, puede ver historial, añadir producto o eliminarlo.
 
-### Especificación de Actores
+### Actors Specification
 
   En el presente documento se realiza la especificación de los diferentes actores que intervienen en la solución propuesta.
 
