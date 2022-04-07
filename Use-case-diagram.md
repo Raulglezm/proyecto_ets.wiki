@@ -12,130 +12,130 @@
 
 
 ### Description
-   La aplicación se puede interactuar con dos actores, donde el usuario es el comprador que puede ver el historial, filtrar, buscar, consultar e iniciar sesión; el vendedor, puede ver historial, añadir producto o eliminarlo.
+   The application can be interacted with two actors, where the user is the buyer who can see the history, filter, search, consult and log in; the seller, you can view history, add product or remove it.
 
 ### Actors Specification
 
-  En el presente documento se realiza la especificación de los diferentes actores que intervienen en la solución propuesta.
+  This document specifies the different actors involved in the proposed solution.
 
 #### GPS
 
   |  Actor | ShopGaming |
   |---|---|
-  | Descripción  | Sistema encargado del mantenimiento cada 7 día  |
-  | Características  | |
-  | Relaciones |   |
-  | Referencias | __Renueva los productos__ |   
-  |  Notas |   |
-  | Autor  | _Wenhui Chen y Raul Gonzales_ |
-  |Fecha | _21/03/2022_ |
+  | Description  | System in charge of maintenance every 7 days  |
+  | Characteristics  | |
+  | Relations |   |
+  | References | __Renew the products__ |   
+  |  Note |   |
+  | Author  | _Wenhui Chen y Raul Gonzales_ |
+  |Date | _21/03/2022_ |
 
-  |  Atributo |||
+  |  Attribute |||
   |---|---|---|
-  | _Nombre_  | _Descripción_  | _Tipo_ |
-  | Renovación | Actualizamos los productos | String |
+  | Name  | _Description_  | _Type_ |
+  | Renewal | We update the products | String |
 
-#### Administrador
+#### Administrator
 
   |  Actor | ShopGaming |
   |---|---|
-  | Descripción  | Gestor de ShopGaming | |
-  | Relaciones |   |
-  | Referencias | Añadir producto, Eliminar producto, Ver historial, Consultar Producto (Si están agotados o no), Modificar Producto , Mostrar Producto__ |   
-  |  Notas |   |
-  | Autor  | _Wenhui Chen y Raul Gonzales_ |
-  |Fecha | _21/03/2022_ |
+  | Description  | ShopGaming manager | |
+  | Relations |   |
+  | References | Add product, Delete product, View history, Consult Product (If they are out of stock or not), Modify Product, Show Product__ |   
+  |  Note |   |
+  | Author  | _Wenhui Chen y Raul Gonzales_ |
+  |Date | _21/03/2022_ |
 
-### Especificación de Casos de uso
+### Specification of Use Cases
 
-#### Ver Historial
+#### View History
 
-|  Caso de Uso	CU | Ver Historial |
+|  Use Cases	CU | View History |
 |---|---|
-| Fuentes  | El caso de uso se sustenta en [este documento](https://github.com/Raulglezm/proyecto_ets/blob/imagen/proyectoCasoDeUso.png).  |
-| Actor  |  Administrador/Usuario |
-| Descripción | El administrador/Usuario mira el historial. |
-| Flujo básico | El administrador/Usuario revisa el historial . |
-| Pre-condiciones | Tiene que haber dado de alta. |  
-| Post-condiciones  | Mirar tu historial. |  
-|  Requerimientos |  |
-|  Notas |  |
-| Autor  | _Wenhui Chen y Raul Gonzales_ |
-|Fecha | _21/03/2022_ |
+| Sources  | The use case is based on [this document](https://github.com/Raulglezm/proyecto_ets/blob/imagen/proyectoCasoDeUso.png).  |
+| Actor  |  Administrator/User |
+| Description | Admin/User view history. |
+| Basic flow | Administrator/User reviews history. |
+| Pre-conditions | Must have discharged. |  
+| Post-conditions  | Look at your history. |  
+|  Requirements |  |
+|  Note |  |
+| Author  | _Wenhui Chen y Raul Gonzales_ |
+| Date | _21/03/2022_ |
 
-#### Añadir Producto
+#### Add Product
 
-|  Caso de Uso	CU | Elegir Producto |
+|  Case of use	CU | Choose Product |
 |---|---|
-| Fuentes  | El caso de uso se sustenta en [este documento](https://github.com/Raulglezm/proyecto_ets/blob/imagen/proyectoCasoDeUso.png).  |
-| Actor  |  Administrador |
-| Descripción | El administrador añade el producto. |
-| Flujo básico | El administrador realizara buscará préviamente un producto para añadirlo . |
-| Pre-condiciones | El producto debe de existir y que esté disponible. |  
-| Post-condiciones  | Buscar producto. |  
-|  Requerimientos |  |
-|  Notas |  |
-| Autor  | _Wenhui Chen y Raul Gonzales_ |
-|Fecha | _21/03/2022_ |
+| Sources  | The use case is based on [this document](https://github.com/Raulglezm/proyecto_ets/blob/imagen/proyectoCasoDeUso.png).  |
+| Actor  |  Administrator |
+| Description | The administrator adds the product. |
+| Basic flow | The administrator will previously search for a product to add it. |
+| Pre-conditions | The product must exist and be available. |  
+| Post-conditions  | Search product. |  
+|  Requirements |  |
+|  Note |  |
+| Author  | _Wenhui Chen y Raul Gonzales_ |
+|Date | _21/03/2022_ |
 
-#### Eliminar Producto
+#### Delete Product
 
-|  Caso de Uso	CU | Eliminar Producto |
+|  Case of use	CU | Delete Product |
 |---|---|
-| Fuentes  | El caso de uso se sustenta en [este documento](https://github.com/Raulglezm/proyecto_ets/blob/imagen/proyectoCasoDeUso.png).  |
-| Actor  |  Administrador |
-| Descripción | El administrador elimina el producto. |
-| Flujo básico | El administrador eliminará el producto. |
-| Pre-condiciones | El producto debe de existir. |  
-| Post-condiciones  | Existir producto. |  
-|  Requerimientos |  |
-|  Notas |  |
-| Autor  | _Wenhui Chen y Raul Gonzales_ |
-|Fecha | _21/03/2022_ |
+| Fuentes  | The use case is based on [this document](https://github.com/Raulglezm/proyecto_ets/blob/imagen/proyectoCasoDeUso.png).  |
+| Actor  |  Administrator |
+| Description | Admin removes product. |
+| Basic flow | The administrator will remove the product. |
+| Pre-conditions | The product must exist. |  
+| Post-conditions  | Exist product. |  
+|  Requirements |  |
+|  Note |  |
+| Author  | _Wenhui Chen y Raul Gonzales_ |
+|Date | _21/03/2022_ |
 
-#### Eliminar Producto
+#### Consult Product
 
-|  Caso de Uso	CU | Consultar Producto |
+|  Case of use	CU | Consult Product |
 |---|---|
-| Fuentes  | El caso de uso se sustenta en [este documento](https://github.com/Raulglezm/proyecto_ets/blob/imagen/proyectoCasoDeUso.png).  |
-| Actor  |  Administrador/Usuario |
-| Descripción | El administrador/Usuario consultará el producto. |
-| Flujo básico | El administrador/Usuario consultará las características del producto. |
-| Pre-condiciones | El producto debe de existir. |  
-| Post-condiciones  | Existir producto. |  
-|  Requerimientos |  |
-|  Notas |  |
-| Autor  | _Wenhui Chen y Raul Gonzales_ |
-|Fecha | _21/03/2022_ |
+| Fuentes  | The use case is based on [this document](https://github.com/Raulglezm/proyecto_ets/blob/imagen/proyectoCasoDeUso.png).  |
+| Actor  |  Administrator/User |
+| Description | The administrator/User will consult the product. |
+| Basic flow | The administrator/User will consult the characteristics of the product. |
+| Pre-conditions | The product must exist. |  
+| Post-conditions  | Exist product. |  
+|  Requirements |  |
+|  Note |  |
+| Author  | _Wenhui Chen y Raul Gonzales_ |
+|Date | _21/03/2022_ |
 
 
-#### Filtrar
+#### Filter
 
-|  Caso de Uso	CU | Filtrar |
+|  Case of use	CU | Filter |
 |---|---|
-| Fuentes  | El caso de uso se sustenta en [este documento](https://github.com/Raulglezm/proyecto_ets/blob/imagen/proyectoCasoDeUso.png).  |
-| Actor  |  Usuario |
-| Descripción | El Usuario filtrará el producto. |
-| Flujo básico | El Usuario filtrará el producto que desee buscar. |
-| Pre-condiciones | El producto debe de existir. |  
-| Post-condiciones  | Existir producto. |  
-|  Requerimientos |  |
-|  Notas |  |
-| Autor  | _Wenhui Chen y Raul Gonzales_ |
-|Fecha | _21/03/2022_ |
+| Fuentes  | The use case is based on [this document](https://github.com/Raulglezm/proyecto_ets/blob/imagen/proyectoCasoDeUso.png).  |
+| Actor  |  User |
+| Description | The User will filter the product. |
+| basic flow | The User will filter the product they want to search for. |
+| Preconditions | The product must exist. |
+| Post-conditions | Exist product. |
+|  Requirements |  |
+|  Note |  |
+| Author  | _Wenhui Chen y Raul Gonzales_ |
+|Date | _21/03/2022_ |
 
-#### Iniciar Sesión
+#### Log in
 
-|  Caso de Uso	CU | Iniciar Sesión |
+|  Case of use	CU | Log in |
 |---|---|
-| Fuentes  | El caso de uso se sustenta en [este documento](https://github.com/Raulglezm/proyecto_ets/blob/imagen/proyectoCasoDeUso.png).  |
-| Actor  |  Usuario |
-| Descripción | El Usuario iniciará sesión. |
-| Flujo básico | El Usuario iniciará sesión. |
-| Pre-condiciones | Tiene que ser una persona. |  
-| Post-condiciones  |  |  
-|  Requerimientos |  |
-|  Notas |  |
-| Autor  | _Wenhui Chen y Raul Gonzales_ |
-|Fecha | _21/03/2022_ |
+| Fuentes  | The use case is based on [this document](https://github.com/Raulglezm/proyecto_ets/blob/imagen/proyectoCasoDeUso.png).  |
+| Actor  |  User |
+| Description | The User will log in. |
+| basic flow | The User will log in. |
+| Preconditions | It has to be a person. |
+| Post-conditions  |  |  
+|  Requirements |  |
+|  Note |  |
+| Author  | _Wenhui Chen y Raul Gonzales_ |
+|Date | _21/03/2022_ |
 
