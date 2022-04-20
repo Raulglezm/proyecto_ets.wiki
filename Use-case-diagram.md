@@ -18,7 +18,7 @@
 
   This document specifies the different actors involved in the proposed solution.
 
-#### GPS
+#### Actor
 
   |  Actor | ShopGaming |
   |---|---|
