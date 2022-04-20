@@ -56,7 +56,7 @@
 | Actor  |  Administrator/User |
 | Description | Admin/User view history. |
 | Basic flow | Administrator/User reviews history. |
-| Pre-conditions | Must have discharged. |  
+| Pre-conditions | Have searched articles. |  
 | Post-conditions  | Look at your history. |  
 |  Requirements |  |
 |  Note |  |
