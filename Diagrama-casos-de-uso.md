@@ -55,7 +55,7 @@ Este documento especifica el __diagrama de casos de uso__ de la aplicación __Sh
 | Actor  |  Administrador/Usuario |
 | Descripción | El administrador/Usuario mira el historial. |
 | Flujo básico | El administrador/Usuario revisa el historial . |
-| Pre-condiciones | Tiene que haber dado de alta. |  
+| Pre-condiciones | haber buscado articulos. |  
 | Post-condiciones  | Mirar tu historial. |  
 |  Requerimientos |  |
 |  Notas |  |
