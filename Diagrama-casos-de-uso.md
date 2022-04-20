@@ -17,7 +17,7 @@ Este documento especifica el __diagrama de casos de uso__ de la aplicación __Sh
 
   En el presente documento se realiza la especificación de los diferentes actores que intervienen en la solución propuesta.
 
-#### GPS
+#### Actores
 
   |  Actor | ShopGaming |
   |---|---|
