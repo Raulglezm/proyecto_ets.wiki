@@ -6,7 +6,7 @@
 ### Introduction
 Este documento especifica el __diagrama de casos de uso__ de la aplicación __ShopGaming__ donde compran los mejores jugadores.
 <div align="center">
-<img src="https://user-images.githubusercontent.com/91153605/159990104-f0ed9071-81ce-45cc-82a3-2c91b05c325c.png" />
+<img src="https://github.com/Raulglezm/proyecto_ets/blob/c737a162113c2ab9b581db7f4eef1de39b0e643f/DiagramaCasoUso.PNG" />
 </div>
 
 
