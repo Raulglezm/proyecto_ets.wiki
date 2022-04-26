@@ -26,7 +26,7 @@ Este documento especifica el __diagrama de casos de uso__ de la aplicación __Sh
   | Relaciones |   |
   | Referencias | __Renueva los productos__ |   
   |  Notas |   |
-  | Autor  | _Wenhui Chen y Raul Gonzales_ |
+  | Autor  | _Wenhui Chen y Raúl González_ |
   |Fecha | _21/03/2022_ |
 
   |  Atributo |||
@@ -42,7 +42,7 @@ Este documento especifica el __diagrama de casos de uso__ de la aplicación __Sh
   | Relaciones |   |
   | Referencias | Añadir producto, Eliminar producto, Ver historial, Consultar Producto (Si están agotados o no), Modificar Producto , Mostrar Producto__ |   
   |  Notas |   |
-  | Autor  | _Wenhui Chen y Raul Gonzales_ |
+  | Autor  | _Wenhui Chen y Raúl González_ |
   |Fecha | _21/03/2022_ |
 
 ### Especificación de Casos de uso
@@ -59,7 +59,7 @@ Este documento especifica el __diagrama de casos de uso__ de la aplicación __Sh
 | Post-condiciones  | Mirar tu historial. |  
 |  Requerimientos |  |
 |  Notas |  |
-| Autor  | _Wenhui Chen y Raul Gonzales_ |
+| Autor  | _Wenhui Chen y Raúl González_ |
 |Fecha | _21/03/2022_ |
 
 #### Añadir Producto
@@ -74,7 +74,7 @@ Este documento especifica el __diagrama de casos de uso__ de la aplicación __Sh
 | Post-condiciones  | Buscar producto. |  
 |  Requerimientos |  |
 |  Notas |  |
-| Autor  | _Wenhui Chen y Raul Gonzales_ |
+| Autor  | _Wenhui Chen y Raúl González_ |
 |Fecha | _21/03/2022_ |
 
 #### Eliminar Producto
@@ -89,7 +89,7 @@ Este documento especifica el __diagrama de casos de uso__ de la aplicación __Sh
 | Post-condiciones  | Existir producto. |  
 |  Requerimientos |  |
 |  Notas |  |
-| Autor  | _Wenhui Chen y Raul Gonzales_ |
+| Autor  | _Wenhui Chen y Raúl González_ |
 |Fecha | _21/03/2022_ |
 
 #### Eliminar Producto
@@ -104,7 +104,7 @@ Este documento especifica el __diagrama de casos de uso__ de la aplicación __Sh
 | Post-condiciones  | Existir producto. |  
 |  Requerimientos |  |
 |  Notas |  |
-| Autor  | _Wenhui Chen y Raul Gonzales_ |
+| Autor  | _Wenhui Chen y Raúl González_ |
 |Fecha | _21/03/2022_ |
 
 
@@ -120,7 +120,7 @@ Este documento especifica el __diagrama de casos de uso__ de la aplicación __Sh
 | Post-condiciones  | Existir producto. |  
 |  Requerimientos |  |
 |  Notas |  |
-| Autor  | _Wenhui Chen y Raul Gonzales_ |
+| Autor  | _Wenhui Chen y Raúl González_ |
 |Fecha | _21/03/2022_ |
 
 #### Iniciar Sesión
@@ -135,5 +135,5 @@ Este documento especifica el __diagrama de casos de uso__ de la aplicación __Sh
 | Post-condiciones  |  |  
 |  Requerimientos |  |
 |  Notas |  |
-| Autor  | _Wenhui Chen y Raul Gonzales_ |
+| Autor  | _Wenhui Chen y Raúl González_ |
 |Fecha | _21/03/2022_ |
