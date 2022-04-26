@@ -7,7 +7,7 @@
 
  This document specifies the __use case diagram__ of the __ShopGaming__ application where the best players buy.
 <div align="center">
-<img src="https://user-images.githubusercontent.com/91153605/159990104-f0ed9071-81ce-45cc-82a3-2c91b05c325c.png" />
+<img src="https://github.com/Raulglezm/proyecto_ets/blob/0a11667c045bc28da93cbb2ab834fe6f7fd1d14e/caseOfUse.PNG" />
 </div>
 
 
