@@ -7,7 +7,7 @@
 * [Manual del Programador][Mprogramador]
 * [Manual de instalación][Musuario]
 
-## Inglés
+## English
 * [HOME: A world for gamers][home ingles]
 * [Definition of Use Cases][use case]
 * [Class Diagram Definition][class diagram]
