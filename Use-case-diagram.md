@@ -27,7 +27,7 @@
   | Relations |   |
   | References | __Renew the products__ |   
   |  Note |   |
-  | Author  | _Wenhui Chen y Raul Gonzales_ |
+  | Author  | _Wenhui Chen y Raúl González_ |
   |Date | _21/03/2022_ |
 
   |  Attribute |||
@@ -43,7 +43,7 @@
   | Relations |   |
   | References | Add product, Delete product, View history, Consult Product (If they are out of stock or not), Modify Product, Show Product__ |   
   |  Note |   |
-  | Author  | _Wenhui Chen y Raul Gonzales_ |
+  | Author  | _Wenhui Chen y Raúl González_ |
   |Date | _21/03/2022_ |
 
 ### Specification of Use Cases
@@ -60,7 +60,7 @@
 | Post-conditions  | Look at your history. |  
 |  Requirements |  |
 |  Note |  |
-| Author  | _Wenhui Chen y Raul Gonzales_ |
+| Author  | _Wenhui Chen y Raúl González_ |
 | Date | _21/03/2022_ |
 
 #### Add Product
@@ -75,14 +75,14 @@
 | Post-conditions  | Search product. |  
 |  Requirements |  |
 |  Note |  |
-| Author  | _Wenhui Chen y Raul Gonzales_ |
+| Author  | _Wenhui Chen y Raúl González_ |
 |Date | _21/03/2022_ |
 
 #### Delete Product
 
 |  Case of use	CU | Delete Product |
 |---|---|
-| Fuentes  | The use case is based on [this document](https://github.com/Raulglezm/proyecto_ets/blob/imagen/proyectoCasoDeUso.png).  |
+| Sources | The use case is based on [this document](https://github.com/Raulglezm/proyecto_ets/blob/imagen/proyectoCasoDeUso.png).  |
 | Actor  |  Administrator |
 | Description | Admin removes product. |
 | Basic flow | The administrator will remove the product. |
@@ -90,14 +90,14 @@
 | Post-conditions  | Exist product. |  
 |  Requirements |  |
 |  Note |  |
-| Author  | _Wenhui Chen y Raul Gonzales_ |
+| Author  | _Wenhui Chen y Raúl González_ |
 |Date | _21/03/2022_ |
 
 #### Consult Product
 
 |  Case of use	CU | Consult Product |
 |---|---|
-| Fuentes  | The use case is based on [this document](https://github.com/Raulglezm/proyecto_ets/blob/imagen/proyectoCasoDeUso.png).  |
+| Sources | The use case is based on [this document](https://github.com/Raulglezm/proyecto_ets/blob/imagen/proyectoCasoDeUso.png).  |
 | Actor  |  Administrator/User |
 | Description | The administrator/User will consult the product. |
 | Basic flow | The administrator/User will consult the characteristics of the product. |
@@ -105,7 +105,7 @@
 | Post-conditions  | Exist product. |  
 |  Requirements |  |
 |  Note |  |
-| Author  | _Wenhui Chen y Raul Gonzales_ |
+| Author  | _Wenhui Chen y Raúl González_ |
 |Date | _21/03/2022_ |
 
 
@@ -113,7 +113,7 @@
 
 |  Case of use	CU | Filter |
 |---|---|
-| Fuentes  | The use case is based on [this document](https://github.com/Raulglezm/proyecto_ets/blob/imagen/proyectoCasoDeUso.png).  |
+| Sources | The use case is based on [this document](https://github.com/Raulglezm/proyecto_ets/blob/imagen/proyectoCasoDeUso.png).  |
 | Actor  |  User |
 | Description | The User will filter the product. |
 | basic flow | The User will filter the product they want to search for. |
@@ -121,21 +121,36 @@
 | Post-conditions | Exist product. |
 |  Requirements |  |
 |  Note |  |
-| Author  | _Wenhui Chen y Raul Gonzales_ |
+| Author  | _Wenhui Chen y Raúl González_ |
 |Date | _21/03/2022_ |
 
 #### Log in
 
 |  Case of use	CU | Log in |
 |---|---|
-| Fuentes  | The use case is based on [this document](https://github.com/Raulglezm/proyecto_ets/blob/imagen/proyectoCasoDeUso.png).  |
+| Sources | The use case is based on [this document](https://github.com/Raulglezm/proyecto_ets/blob/imagen/proyectoCasoDeUso.png).  |
 | Actor  |  User |
 | Description | The User will log in. |
 | basic flow | The User will log in. |
-| Preconditions | It has to be a person. |
+| Pre-conditions | It has to be a person. |
 | Post-conditions  |  |  
 |  Requirements |  |
 |  Note |  |
-| Author  | _Wenhui Chen y Raul Gonzales_ |
+| Author  | _Wenhui Chen y Raúl González_ |
 |Date | _21/03/2022_ |
+
+#### Registrarse
+
+|  Caso de Uso	CU | Registrarse |
+|---|---|
+| Sources | The use case is based on [este documento](https://github.com/Raulglezm/proyecto_ets/blob/imagen/proyectoCasoDeUso.png).  |
+| Actor  |  User and Seller |
+| Description | Both will have to register to be able to log in. |
+| Basic flow | The User can register. |
+| Pre-coconditions | It has to be a person. |  
+| Post-conditions  | You will be able to log in. |  
+|  Requirements |  |
+|  Note |  |
+| Author  | _Wenhui Chen y Raúl González_ |
+|Date| _25/04/2022_ |
 
