@@ -1,5 +1,5 @@
 <div align="center">
-<img src="https://user-images.githubusercontent.com/91153605/159986949-7232577f-3119-4981-9827-b79473dc71dc.png" />
+<img src="https://github.com/Raulglezm/proyecto_ets/blob/imagen/class%20diagram.PNG" />
 </div>
 
 ## Description
