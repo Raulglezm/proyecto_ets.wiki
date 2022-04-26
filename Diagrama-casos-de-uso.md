@@ -128,11 +128,26 @@ Este documento especifica el __diagrama de casos de uso__ de la aplicación __Sh
 |  Caso de Uso	CU | Iniciar Sesión |
 |---|---|
 | Fuentes  | El caso de uso se sustenta en [este documento](https://github.com/Raulglezm/proyecto_ets/blob/imagen/proyectoCasoDeUso.png).  |
-| Actor  |  Usuario |
+| Actor  |  Usuario y Vendedor|
 | Descripción | El Usuario iniciará sesión. |
 | Flujo básico | El Usuario iniciará sesión. |
-| Pre-condiciones | Tiene que ser una persona. |  
+| Pre-condiciones | Tiene que estar registrado. |  
 | Post-condiciones  |  |  
+|  Requerimientos |  |
+|  Notas |  |
+| Autor  | _Wenhui Chen y Raúl González_ |
+|Fecha | _21/03/2022_ |
+
+#### Registrarse
+
+|  Caso de Uso	CU | Registrarse |
+|---|---|
+| Fuentes  | El caso de uso se sustenta en [este documento](https://github.com/Raulglezm/proyecto_ets/blob/imagen/proyectoCasoDeUso.png).  |
+| Actor  |  Usuario y Vendedor|
+| Descripción | ambos tendrán que registrarse para poder iniciar sesión |
+| Flujo básico | El Usuario se podrá registrar. |
+| Pre-condiciones | Tiene que ser una persona. |  
+| Post-condiciones  | Podrá iniciar sesión |  
 |  Requerimientos |  |
 |  Notas |  |
 | Autor  | _Wenhui Chen y Raúl González_ |
