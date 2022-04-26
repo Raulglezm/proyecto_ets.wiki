@@ -25,7 +25,7 @@
 
 [home ingles]: https://github.com/Raulglezm/proyecto_ets/wiki/HOME-:-A-WORLD-FOR-GAMERS
 [use case]: https://github.com/Raulglezm/proyecto_ets/wiki/Use-case-diagram
-[class diagram]:
+[class diagram]: https://github.com/Raulglezm/proyecto_ets/wiki/Class-Diagram-Definition
 [Mprogrammer]: https://github.com/Raulglezm/proyecto_ets/wiki/Programmer's-Guide
 [MUser]: https://github.com/Raulglezm/proyecto_ets/wiki/User's-manual
 [Footnote]
