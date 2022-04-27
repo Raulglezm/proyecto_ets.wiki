@@ -7,12 +7,14 @@
 * [Manual del Programador][Mprogramador]
 * [Manual de instalación][Musuario]
 * [Diagrama Entidad Relacion][diagrama ER]
+
 ## English
 * [HOME: A world for gamers][home ingles]
 * [Definition of Use Cases][use case]
 * [Class Diagram Definition][class diagram]
 * [Programmer's Manual][Mprogrammer]
 * [Installation Manual][MUser]
+* [Entity relationship diagram][diagram ER]
 
 [home]: https://github.com/Raulglezm/proyecto_ets/wiki/HOME:-UN-MUNDO-PARA-JUGADORES
 [caso de uso]: https://github.com/Raulglezm/proyecto_ets/wiki/Diagrama-casos-de-uso
@@ -26,3 +28,4 @@
 [class diagram]: https://github.com/Raulglezm/proyecto_ets/wiki/Class-Diagram-Definition
 [Mprogrammer]: https://github.com/Raulglezm/proyecto_ets/wiki/Programmer's-Guide
 [MUser]: https://github.com/Raulglezm/proyecto_ets/wiki/User's-manual
+[diagram ER]: https://github.com/Raulglezm/proyecto_ets/wiki/Entity-relationship-diagram
