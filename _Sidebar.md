@@ -6,7 +6,7 @@
 * [Definición del Diagrama de Clase][diagrama de clase]
 * [Manual del Programador][Mprogramador]
 * [Manual de instalación][Musuario]
-
+* [Diagrama Entidad Relacion][diagrama ER]
 ## English
 * [HOME: A world for gamers][home ingles]
 * [Definition of Use Cases][use case]
@@ -19,6 +19,7 @@
 [diagrama de clase]: https://github.com/Raulglezm/proyecto_ets/wiki/Diagrama-de-Clases
 [Mprogramador]: https://github.com/Raulglezm/proyecto_ets/wiki/Manual-del-programador
 [Musuario]: https://github.com/Raulglezm/proyecto_ets/wiki/Manual-del-usuario
+[diagrama ER]: https://github.com/Raulglezm/proyecto_ets/wiki/Diagrama-Entidad-Relacion
 
 [home ingles]: https://github.com/Raulglezm/proyecto_ets/wiki/HOME-:-A-WORLD-FOR-GAMERS
 [use case]: https://github.com/Raulglezm/proyecto_ets/wiki/Use-case-diagram
